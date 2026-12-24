@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This repository is retired and read-only.** Active development continues in [KovaForge/computer-use](https://github.com/KovaForge/computer-use).
+> The original project is [trycua/cua](https://github.com/trycua/cua).
+
 <div align="center">
   <a href="https://cua.ai" target="_blank" rel="noopener noreferrer">
     <picture>
